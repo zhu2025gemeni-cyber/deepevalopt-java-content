@@ -1,0 +1,12 @@
+mode: local
+judge:
+  base_url: http://localhost:11434/v1
+  api_key: ollama
+  model: qwen2.5:latest
+eval:
+  dataset: examples/cases.json
+  traces_dir: output/demo-traces
+  results_dir: output/content
+  concurrency: 1
+optimize:
+  llm_enhance: false

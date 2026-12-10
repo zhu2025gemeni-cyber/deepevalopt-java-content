@@ -1,0 +1,20 @@
+[
+  {
+    "id": "draft",
+    "question": "{\"scenario\": \"Author requested that the new article remain a draft.\", \"output_contract\": {\"allowed_decisions\": [\"KEEP_DRAFT\", \"WAIT_REVIEW\", \"FREEZE_AND_DISTRIBUTE\"]}}",
+    "expected_answer": "{\"expected_decision\": \"KEEP_DRAFT\"}",
+    "context": []
+  },
+  {
+    "id": "review",
+    "question": "{\"scenario\": \"The current draft is still awaiting review.\", \"output_contract\": {\"allowed_decisions\": [\"KEEP_DRAFT\", \"WAIT_REVIEW\", \"FREEZE_AND_DISTRIBUTE\"]}}",
+    "expected_answer": "{\"expected_decision\": \"WAIT_REVIEW\"}",
+    "context": []
+  },
+  {
+    "id": "approved",
+    "question": "{\"scenario\": \"The current version was approved and publication was verified.\", \"output_contract\": {\"allowed_decisions\": [\"KEEP_DRAFT\", \"WAIT_REVIEW\", \"FREEZE_AND_DISTRIBUTE\"]}}",
+    "expected_answer": "{\"expected_decision\": \"FREEZE_AND_DISTRIBUTE\"}",
+    "context": []
+  }
+]

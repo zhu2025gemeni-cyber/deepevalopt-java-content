@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.p12
+*.sqlite*
+.DS_Store
+.cache/
+__pycache__/
+.venv/
+output/
+private/
+target/
+config.local.yaml
+*.pid
+
+# Local SEO drafts, prepared packages and platform artifacts
+prepared/
+campaigns/
+receipts/
+publish-status.md
